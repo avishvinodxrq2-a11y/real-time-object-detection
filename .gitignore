@@ -1,0 +1,29 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights
+*.pt
+
+# Environment variables
+.env
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
